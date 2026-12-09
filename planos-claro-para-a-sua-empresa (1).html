@@ -1,0 +1,1163 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <meta name="description" content="Planos Claro para a sua empresa: celular, internet fibra e combos para CNPJ e MEI, com atendimento direto pelo WhatsApp com o consultor Luan." />
+    <link rel="icon" href="data:," />
+    <title>Planos Claro para a sua empresa | Luan · Revenda Autorizada Claro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      :root{
+        --red:#da291c; --red-dark:#b71f14; --red-soft:#fdecea;
+        --ink:#1b1b1f; --muted:#5f6368; --line:#e2e4e8;
+        --bg:#ffffff; --bg-gray:#f2f3f5; --card:#ffffff;
+        --green:#128548; --green-dark:#0d6e3a;
+        --dark:#1d1d20;
+        --radius:18px;
+        --header-h:64px;
+      }
+      *{ box-sizing:border-box; }
+      html{ scroll-behavior:smooth; }
+      body{
+        margin:0; font-family:'Montserrat',system-ui,-apple-system,'Segoe UI',sans-serif;
+        color:var(--ink); background:var(--bg); line-height:1.55; font-size:16px;
+        padding-bottom:max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height:2.25rem; }
+      img{ max-width:100%; }
+      a{ color:var(--red-dark); }
+      .conteudo{ max-width:1000px; margin:0 auto; padding:0 20px; }
+      section{ scroll-margin-top:calc(var(--header-h) + 12px); }
+
+      /* ---------- Header ---------- */
+      header.topo{
+        position:sticky; top:0; z-index:60; background:var(--red); color:#fff;
+        box-shadow:0 1px 6px rgba(0,0,0,.18);
+      }
+      .topo-in{ max-width:1180px; margin:0 auto; padding:0 16px; height:var(--header-h);
+        display:flex; align-items:center; gap:18px; }
+      .marca{ display:flex; align-items:center; gap:10px; color:#fff; text-decoration:none; flex:none; }
+      .marca .claro{ font-weight:800; font-size:26px; letter-spacing:-.5px; line-height:1; }
+      .marca .claro sup{ font-size:12px; font-weight:700; }
+      .marca .divisor{ width:1px; height:30px; background:rgba(255,255,255,.55); }
+      .marca .revenda{ font-size:10.5px; font-weight:600; line-height:1.25; text-transform:none; }
+      nav.menu{ display:flex; gap:2px; margin-left:auto; align-items:center; }
+      nav.menu a{
+        color:#fff; text-decoration:none; font-weight:600; font-size:14.5px;
+        padding:9px 12px; border-radius:9px; white-space:nowrap;
+      }
+      nav.menu a:hover{ background:rgba(0,0,0,.16); }
+      .btn-whats-topo{
+        background:#fff; color:var(--red-dark) !important; font-weight:700;
+        display:inline-flex; align-items:center; gap:7px; border-radius:11px; margin-left:8px;
+      }
+      .btn-whats-topo:hover{ background:#f3f3f3 !important; }
+      .btn-menu{ display:none; margin-left:auto; background:transparent; border:0; color:#fff;
+        width:44px; height:44px; border-radius:10px; cursor:pointer; align-items:center; justify-content:center; }
+      .btn-menu svg{ width:26px; height:26px; }
+      @media (max-width:900px){
+        nav.menu{
+          display:none; position:absolute; top:var(--header-h); left:0; right:0;
+          background:var(--red); flex-direction:column; align-items:stretch; padding:10px 16px 16px; gap:4px;
+          box-shadow:0 10px 18px rgba(0,0,0,.22);
+        }
+        nav.menu.aberto{ display:flex; }
+        nav.menu a{ padding:12px; font-size:16px; }
+        .btn-whats-topo{ margin-left:0; justify-content:center; }
+        .btn-menu{ display:inline-flex; }
+      }
+
+      /* ---------- Hero ---------- */
+      .hero{ padding:64px 0 56px; }
+      .kicker{ color:var(--red); font-weight:700; font-size:13px; letter-spacing:.14em; text-transform:uppercase; margin:0 0 14px; }
+      h1{ font-size:clamp(38px,6vw,58px); line-height:1.08; font-weight:800; letter-spacing:-1px; margin:0 0 18px; max-width:640px; }
+      .hero .sub{ font-size:19px; color:#3c4043; max-width:520px; margin:0 0 34px; }
+      .hero-ctas{ display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+      @media (max-width:640px){ .hero-ctas{ grid-template-columns:1fr; } }
+      .cta-grande{
+        display:flex; align-items:center; gap:16px; text-decoration:none; border-radius:var(--radius);
+        padding:22px; color:#fff; min-height:96px;
+      }
+      .cta-grande .ic{ width:52px; height:52px; flex:none; border-radius:12px; background:rgba(255,255,255,.18);
+        display:flex; align-items:center; justify-content:center; }
+      .cta-grande .ic svg{ width:26px; height:26px; }
+      .cta-grande b{ display:block; font-size:19px; }
+      .cta-grande span{ font-size:14.5px; opacity:.92; }
+      .cta-grande .seta{ margin-left:auto; font-size:22px; font-weight:700; }
+      .cta-vermelho{ background:var(--red); }
+      .cta-vermelho:hover{ background:var(--red-dark); }
+      .cta-escuro{ background:var(--dark); }
+      .cta-escuro:hover{ background:#000; }
+      .cta-escuro .ic{ background:rgba(255,255,255,.14); }
+      .consultor{ display:flex; align-items:center; gap:14px; margin-top:34px; }
+      .avatar{ width:56px; height:56px; border-radius:50%; background:var(--red); color:#fff;
+        display:flex; align-items:center; justify-content:center; font-weight:800; font-size:24px; flex:none; }
+      .consultor .rotulo{ color:var(--muted); font-size:14px; }
+      .consultor .nome{ font-weight:700; font-size:17px; }
+      .consultor a{ font-weight:600; font-size:15px; }
+
+      /* ---------- Seções genéricas ---------- */
+      .secao{ padding:72px 0; }
+      .secao.cinza{ background:var(--bg-gray); }
+      h2{ font-size:clamp(30px,4.4vw,42px); line-height:1.15; font-weight:800; letter-spacing:-.6px; margin:0 0 14px; max-width:560px; }
+      .secao .intro{ color:#3c4043; font-size:17.5px; max-width:600px; margin:0 0 34px; }
+      .nota{ color:var(--muted); font-size:14px; margin-top:22px; }
+
+      /* ---------- Por que CNPJ ---------- */
+      .duas-col{ display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+      @media (max-width:700px){ .duas-col{ grid-template-columns:1fr; } }
+      .cartao{ background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:28px; }
+      .cartao.destaque{ background:var(--red); border-color:var(--red); color:#fff; }
+      .cartao .rotulo-card{ font-weight:700; font-size:14.5px; color:var(--muted); margin:0 0 10px; }
+      .cartao.destaque .rotulo-card{ color:#fff; }
+      .cartao h3{ font-size:23px; line-height:1.25; margin:0 0 12px; font-weight:800; }
+      .cartao p{ margin:0; color:#3c4043; }
+      .cartao.destaque p{ color:#fff; }
+      .acoes{ display:flex; gap:12px; flex-wrap:wrap; margin-top:26px; }
+      .btn{ display:inline-flex; align-items:center; justify-content:center; gap:9px; border-radius:12px;
+        padding:13px 22px; font-weight:700; font-size:15.5px; text-decoration:none; cursor:pointer; border:1px solid transparent;
+        font-family:inherit; min-height:48px; }
+      .btn-vermelho{ background:var(--red); color:#fff; }
+      .btn-vermelho:hover{ background:var(--red-dark); }
+      .btn-contorno{ background:#fff; color:var(--ink); border-color:#c9ccd1; }
+      .btn-contorno:hover{ border-color:var(--ink); }
+      .btn-verde{ background:var(--green); color:#fff; }
+      .btn-verde:hover{ background:var(--green-dark); }
+      .btn svg{ width:19px; height:19px; flex:none; }
+
+      /* ---------- Contratar ---------- */
+      .servicos{ display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-bottom:26px; }
+      @media (max-width:820px){ .servicos{ grid-template-columns:1fr 1fr; } }
+      .servico{ display:flex; align-items:center; gap:12px; text-align:left; background:#fff; border:1.5px solid var(--line);
+        border-radius:14px; padding:16px; cursor:pointer; font-family:inherit; min-height:76px; width:100%; }
+      .servico .ic{ color:var(--red); flex:none; display:flex; }
+      .servico .ic svg{ width:24px; height:24px; }
+      .servico b{ display:block; font-size:15.5px; color:var(--ink); }
+      .servico span{ font-size:13.5px; color:var(--muted); }
+      .servico[aria-pressed="true"]{ border-color:var(--red); background:var(--red-soft); }
+      .operacoes{ display:flex; gap:10px; flex-wrap:wrap; margin:6px 0 10px; }
+      .pill{ border:1.5px solid var(--line); background:#fff; border-radius:999px; padding:10px 18px;
+        font-weight:600; font-size:14.5px; cursor:pointer; font-family:inherit; min-height:44px; }
+      .pill[aria-pressed="true"]{ background:var(--dark); color:#fff; border-color:var(--dark); }
+      .pill.claro[aria-pressed="true"]{ background:var(--red); border-color:var(--red); }
+      .op-desc{ color:#3c4043; max-width:640px; margin:4px 0 26px; }
+      .filtros{ display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin:18px 0 8px; }
+      @media (max-width:820px){ .filtros{ grid-template-columns:1fr 1fr; } }
+      @media (max-width:480px){ .filtros{ grid-template-columns:1fr; } }
+      .campo label{ display:block; font-weight:700; font-size:14px; margin-bottom:7px; }
+      .campo label .opcional{ font-weight:500; color:var(--muted); }
+      .campo select, .campo input[type="text"], .campo input[type="number"], .campo input[type="tel"]{
+        width:100%; padding:11px 13px; border:1.5px solid #c9ccd1; border-radius:11px; font:inherit; font-size:15.5px;
+        background:#fff; color:var(--ink); min-height:48px;
+      }
+      .campo select:focus, .campo input:focus{ outline:2px solid var(--red); outline-offset:1px; border-color:var(--red); }
+      .campo .ajuda{ font-size:13.5px; color:var(--muted); margin-top:6px; }
+      .contagem{ color:var(--muted); font-size:15px; margin:14px 0 18px; }
+
+      .grade-planos{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+      @media (max-width:900px){ .grade-planos{ grid-template-columns:1fr 1fr; } }
+      @media (max-width:580px){ .grade-planos{ grid-template-columns:1fr; } }
+      .plano{ background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:24px; display:flex; flex-direction:column; }
+      .plano .topo-card{ display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:14px; }
+      .plano .familia{ font-weight:600; color:var(--muted); font-size:14.5px; }
+      .selo{ background:var(--red-soft); color:var(--red-dark); font-weight:700; font-size:12px;
+        padding:5px 10px; border-radius:999px; white-space:nowrap; }
+      .plano .grande{ font-size:42px; font-weight:800; letter-spacing:-1px; line-height:1.05; }
+      .plano .grande small{ font-size:19px; font-weight:800; }
+      .plano .detalhe-gb{ color:var(--muted); font-size:14.5px; margin:6px 0 18px; }
+      .plano .preco{ color:var(--red); font-size:27px; font-weight:800; }
+      .plano .preco-sub{ color:var(--muted); font-size:13.5px; margin-bottom:6px; }
+      .plano .promo{ background:#fff7e6; border:1px solid #f2d492; color:#7a5200; font-size:13.5px; font-weight:600;
+        border-radius:10px; padding:8px 11px; margin:8px 0 4px; }
+      .plano .total-linhas{ font-size:14px; font-weight:600; margin-top:6px; }
+      .plano .btn{ margin-top:auto; }
+      .plano .rodape-card{ display:flex; align-items:center; justify-content:space-between; gap:10px; margin-top:16px; }
+      .link-detalhes{ background:none; border:0; color:#3c4043; font:inherit; font-size:14.5px; font-weight:600;
+        cursor:pointer; padding:10px 4px; text-decoration:underline; text-underline-offset:3px; }
+      .chk-comparar{ display:inline-flex; align-items:center; gap:8px; font-size:14.5px; font-weight:600; cursor:pointer; padding:10px 4px; }
+      .chk-comparar input{ width:20px; height:20px; accent-color:var(--red); }
+      .plano .mais{ display:none; border-top:1px solid var(--line); margin-top:14px; padding-top:14px; font-size:14.5px; color:#3c4043; }
+      .plano .mais.aberto{ display:block; }
+      .plano .mais ul{ margin:8px 0; padding-left:18px; }
+      .plano .mais li{ margin:3px 0; }
+      .vazio{ grid-column:1/-1; text-align:center; color:var(--muted); padding:34px 10px; }
+
+      /* ---------- Comparar ---------- */
+      .comparar-vazio{ background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:30px; text-align:center; color:#3c4043; }
+      .tabela-wrap{ overflow-x:auto; background:#fff; border:1px solid var(--line); border-radius:var(--radius); }
+      table.comparacao{ border-collapse:collapse; width:100%; min-width:520px; font-size:15px; }
+      table.comparacao th, table.comparacao td{ padding:14px 16px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top; }
+      table.comparacao th{ font-weight:700; background:#fafafa; }
+      table.comparacao td.rotulo{ font-weight:700; color:var(--muted); width:170px; }
+      table.comparacao tr.dif td{ background:#fff5f4; }
+      table.comparacao .melhor{ color:var(--green-dark); font-weight:800; }
+
+      /* ---------- Economizar ---------- */
+      .sim-grade{ display:grid; grid-template-columns:1.15fr .85fr; gap:20px; align-items:start; }
+      @media (max-width:820px){ .sim-grade{ grid-template-columns:1fr; } }
+      .sim-form{ background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:26px; }
+      .sim-form .duas{ display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+      @media (max-width:520px){ .sim-form .duas{ grid-template-columns:1fr; } }
+      .sim-form .campo{ margin-bottom:18px; }
+      .radios{ display:flex; flex-direction:column; gap:6px; }
+      .radios label, .checks label{ display:flex; align-items:center; gap:10px; font-size:15.5px; cursor:pointer; padding:8px 2px; min-height:40px; }
+      .radios input, .checks input{ width:20px; height:20px; accent-color:var(--red); flex:none; }
+      .checks{ display:flex; flex-direction:column; gap:2px; }
+      .grupo-rotulo{ font-weight:700; font-size:14.5px; margin:16px 0 6px; }
+      .sim-resultado{ background:var(--bg-gray); border-radius:var(--radius); padding:28px; min-height:180px; }
+      .sim-resultado .placeholder{ color:#3c4043; text-align:center; padding:26px 6px; }
+      .sim-resultado h3{ margin:0 0 6px; font-size:20px; }
+      .sim-resultado .economia{ font-size:34px; font-weight:800; color:var(--green-dark); letter-spacing:-.5px; margin:8px 0 2px; }
+      .sim-resultado .economia.negativa{ color:var(--red-dark); }
+      .sim-resultado dl{ margin:16px 0; }
+      .sim-resultado dl div{ display:flex; justify-content:space-between; gap:14px; padding:8px 0; border-bottom:1px solid #dde0e4; font-size:15px; }
+      .sim-resultado dt{ color:var(--muted); }
+      .sim-resultado dd{ margin:0; font-weight:700; text-align:right; }
+      .erro{ color:var(--red-dark); font-weight:600; font-size:14.5px; margin-top:10px; }
+      .casos{ display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-top:44px; }
+      @media (max-width:900px){ .casos{ grid-template-columns:1fr 1fr; } }
+      @media (max-width:520px){ .casos{ grid-template-columns:1fr; } }
+      .caso{ background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px; }
+      .caso b{ display:block; margin-bottom:7px; font-size:16px; }
+      .caso p{ margin:0; color:#3c4043; font-size:14.5px; }
+      .fatura{ background:var(--bg-gray); border-radius:var(--radius); padding:28px; margin-top:22px; }
+      .fatura h3{ margin:0 0 8px; font-size:21px; }
+      .fatura p{ margin:0 0 18px; color:#3c4043; max-width:640px; }
+
+      /* ---------- Benefícios ---------- */
+      .legenda{ display:flex; gap:8px; flex-wrap:wrap; margin:0 0 22px; }
+      .tag{ font-size:12.5px; font-weight:700; padding:5px 11px; border-radius:999px; }
+      .tag-incluso{ background:#e2f4e7; color:#0d6e3a; }
+      .tag-desconto{ background:#e3ecfd; color:#1a4fa0; }
+      .tag-contratacao{ background:#fdf0d3; color:#7a5200; }
+      .grade-benef{ display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+      @media (max-width:760px){ .grade-benef{ grid-template-columns:1fr; } }
+      .benef{ background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:22px; display:flex; gap:18px; }
+      .benef .tile{ width:110px; height:110px; flex:none; border-radius:14px; background:var(--red-soft);
+        display:flex; align-items:center; justify-content:center; color:var(--red); }
+      .benef .tile svg{ width:44px; height:44px; }
+      @media (max-width:480px){ .benef .tile{ width:76px; height:76px; } .benef .tile svg{ width:32px; height:32px; } }
+      .benef h3{ margin:0 0 8px; font-size:17px; }
+      .benef p{ margin:10px 0 0; color:#3c4043; font-size:15px; }
+      .benef details{ margin-top:10px; }
+      .benef summary{ font-weight:600; font-size:14.5px; cursor:pointer; color:#3c4043; padding:6px 0; }
+      .benef details p{ font-size:14px; margin:6px 0 0; }
+
+      /* ---------- Cobertura / formulários ---------- */
+      .form-linha{ display:grid; grid-template-columns:1fr 1fr 1fr; gap:14px; }
+      @media (max-width:700px){ .form-linha{ grid-template-columns:1fr; } }
+
+      /* ---------- Instalar ---------- */
+      .passos{ counter-reset:passo; margin:0; padding:0; list-style:none; }
+      .passos li{ position:relative; padding:10px 0 10px 46px; color:#3c4043; }
+      .passos li::before{ counter-increment:passo; content:counter(passo); position:absolute; left:0; top:8px;
+        width:30px; height:30px; border-radius:50%; background:var(--red); color:#fff; font-weight:700;
+        display:flex; align-items:center; justify-content:center; font-size:15px; }
+      .passos b{ color:var(--ink); }
+
+      /* ---------- FAQ ---------- */
+      .faq{ border-top:1px solid var(--line); }
+      .faq details{ border-bottom:1px solid var(--line); }
+      .faq summary{ font-weight:700; font-size:16.5px; cursor:pointer; padding:18px 6px; list-style:none;
+        display:flex; justify-content:space-between; align-items:center; gap:14px; min-height:52px; }
+      .faq summary::-webkit-details-marker{ display:none; }
+      .faq summary::after{ content:"+"; font-size:24px; color:var(--red); font-weight:700; flex:none; }
+      .faq details[open ] summary::after{ content:"–"; }
+      .faq details p{ margin:0; padding:0 6px 20px; color:#3c4043; max-width:760px; }
+
+      /* ---------- CTA final / rodapé ---------- */
+      .chamada{ background:var(--dark); color:#fff; padding:64px 0; text-align:left; }
+      .chamada h2{ color:#fff; }
+      .chamada p{ color:#d7d7db; font-size:17.5px; margin:0 0 26px; }
+      footer{ padding:34px 0 110px; color:var(--muted); font-size:14px; }
+      footer .nome-rodape{ color:var(--ink); font-weight:700; font-size:15.5px; margin-bottom:8px; }
+      footer p{ margin:0 0 8px; max-width:760px; }
+
+      /* ---------- Flutuantes ---------- */
+      .flut-whats{
+        position:fixed; right:16px; bottom:calc(16px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        z-index:70; background:var(--green); color:#fff; text-decoration:none; font-weight:700; font-size:15px;
+        display:inline-flex; align-items:center; gap:9px; padding:13px 18px; border-radius:999px;
+        box-shadow:0 6px 18px rgba(0,0,0,.28); min-height:50px;
+      }
+      .flut-whats svg{ width:21px; height:21px; }
+      .barra-comparar{
+        position:fixed; left:50%; transform:translateX(-50%);
+        bottom:calc(78px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        z-index:70; background:var(--dark); color:#fff; border-radius:999px; padding:8px 8px 8px 18px;
+        display:none; align-items:center; gap:14px; box-shadow:0 8px 22px rgba(0,0,0,.3); max-width:calc(100vw - 24px);
+      }
+      .barra-comparar.visivel{ display:flex; }
+      .barra-comparar .qtd{ font-size:14.5px; font-weight:600; white-space:nowrap; }
+      .barra-comparar .btn{ min-height:42px; padding:9px 18px; }
+      .barra-comparar .limpar{ background:none; border:0; color:#fff; font:inherit; font-weight:600; cursor:pointer; padding:10px 6px; text-decoration:underline; }
+      .escondido{ display:none !important; }
+    </style>
+  </head>
+  <body>
+    <!-- Ícones reutilizáveis -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <defs>
+        <symbol id="i-whats" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.6-1.5.1-.2 0-.4 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z"/></symbol>
+        <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+        <symbol id="i-empresa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M4 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16M14 9h5a1 1 0 0 1 1 1v11M2 21h20M7 8h2m-2 4h2m-2 4h2m4-8h0m0 4h0m0 4h0m4-4h0m0 4h0"/></symbol>
+        <symbol id="i-calc" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M6 2h12a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1Zm2 4h8M8.5 11h.01M12 11h.01M15.5 11h.01M8.5 14.5h.01M12 14.5h.01M15.5 14.5h.01M8.5 18h.01M12 18h.01M15.5 18h.01"/></symbol>
+        <symbol id="i-celular" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M7 2h10a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1Zm4 17h2"/></symbol>
+        <symbol id="i-wifi" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M2.5 9a15 15 0 0 1 19 0M5.5 12.5a10 10 0 0 1 13 0M8.6 16a5 5 0 0 1 6.8 0M12 19.4h.01"/></symbol>
+        <symbol id="i-presente" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M4 11h16v10H4zM3 7h18v4H3zM12 7v14M12 7s-4 .2-4-2a2 2 0 0 1 4-1c.6.6 0 3 0 3Zm0 0s4 .2 4-2a2 2 0 0 0-4-1c-.6.6 0 3 0 3Z"/></symbol>
+        <symbol id="i-engrenagem" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm7.4-3a7.4 7.4 0 0 0-.1-1.2l2-1.5-2-3.4-2.3 1a7.6 7.6 0 0 0-2-1.2L14.6 3h-4L10.2 5.7a7.6 7.6 0 0 0-2 1.2l-2.3-1-2 3.4 2 1.5a7.4 7.4 0 0 0 0 2.4l-2 1.5 2 3.4 2.3-1a7.6 7.6 0 0 0 2 1.2l.4 2.7h4l.4-2.7a7.6 7.6 0 0 0 2-1.2l2.3 1 2-3.4-2-1.5c.06-.4.1-.8.1-1.2Z"/></symbol>
+        <symbol id="i-sinal" viewBox="0 0 24 24"><path fill="currentColor" d="M4 20v-6h3v6H4Zm6 0V9h3v11h-3Zm6 0V5h3v15h-3Z"/></symbol>
+        <symbol id="i-aviao" viewBox="0 0 24 24"><path fill="currentColor" d="M21.5 4.6a1.6 1.6 0 0 0-2-1.9L4 9.4l-1.7-.5A1 1 0 0 0 1.4 9.7l1 3.2a1 1 0 0 0 .7.7l2 .5-1 2.2-2.3-.7a1 1 0 0 0-1.2 1.4l.6 1.3a1.5 1.5 0 0 0 1 .8l3.5.9a2 2 0 0 0 2-1l1.1-2.4 5.5 1.4 2.1 4.1c.2.5.9.6 1.3.2l1.5-1.6a1.2 1.2 0 0 0 .3-1.2L17.4 11 20 8.4c1.2-1.1 1.8-2.6 1.5-3.8Z" transform="rotate(8 12 12) scale(.92) translate(1 1)"/></symbol>
+        <symbol id="i-escudo" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Zm-3.5 9.5 2.5 2.5 4.5-5"/></symbol>
+        <symbol id="i-livro" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4a1 1 0 0 0-1-1H6.5A2.5 2.5 0 0 0 4 5.5v14ZM4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
+        <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.5 0-3-.4-4.2-1.1L3 20l1.1-5.3A8.5 8.5 0 1 1 21 11.5Z"/></symbol>
+        <symbol id="i-fone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></symbol>
+        <symbol id="i-nuvem" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M17.5 19a4.5 4.5 0 0 0 .4-9A7 7 0 0 0 4.2 12 3.8 3.8 0 0 0 6 19h11.5Z"/></symbol>
+        <symbol id="i-coracao" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M19.8 5.1a5 5 0 0 0-7.1 0l-.7.7-.7-.7a5 5 0 1 0-7.1 7.1l7.8 7.8 7.8-7.8a5 5 0 0 0 0-7.1Z"/></symbol>
+      </defs>
+    </svg>
+
+    <header class="topo">
+      <div class="topo-in">
+        <a class="marca" href="#inicio" aria-label="Claro — Revenda Autorizada">
+          <span class="claro">Claro<sup>–</sup></span>
+          <span class="divisor"></span>
+          <span class="revenda">Revenda<br />Autorizada</span>
+        </a>
+        <button class="btn-menu" id="btn-menu" aria-label="Abrir menu" aria-expanded="false">
+          <svg><use href="#i-menu" /></svg>
+        </button>
+        <nav class="menu" id="menu" aria-label="Seções do site">
+          <a href="#contratar">Contratar</a>
+          <a href="#comparar">Comparar</a>
+          <a href="#economizar">Economizar</a>
+          <a href="#beneficios">Benefícios</a>
+          <a href="#cobertura">Cobertura</a>
+          <a href="#instalar">Instalar app</a>
+          <a href="#duvidas">Dúvidas</a>
+          <a class="btn-whats-topo" data-wa data-msg="Olá, Luan! Vim pelo site e quero falar sobre os planos Claro." href="#" target="_blank" rel="noopener">
+            <svg width="17" height="17"><use href="#i-whats" /></svg> WhatsApp
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="principal">
+      <!-- HERO -->
+      <section class="hero" id="inicio">
+        <div class="conteudo">
+          <p class="kicker">Revenda Autorizada Claro</p>
+          <h1>Planos Claro para a sua empresa</h1>
+          <p class="sub">Celular, internet fibra e combos para CNPJ e MEI, com atendimento direto pelo WhatsApp.</p>
+          <div class="hero-ctas">
+            <a class="cta-grande cta-vermelho" href="#contratar">
+              <span class="ic"><svg><use href="#i-empresa" /></svg></span>
+              <span><b>Quero contratar</b><span>Celular, internet fibra e combos</span></span>
+              <span class="seta">→</span>
+            </a>
+            <a class="cta-grande cta-escuro" href="#economizar">
+              <span class="ic"><svg><use href="#i-calc" /></svg></span>
+              <span><b>Quero economizar</b><span>Ver quanto economizo ou migrar para CNPJ</span></span>
+              <span class="seta">→</span>
+            </a>
+          </div>
+          <div class="consultor">
+            <span class="avatar" aria-hidden="true">L</span>
+            <span>
+              <span class="rotulo">Seu consultor</span><br />
+              <span class="nome">Luan</span><br />
+              <a data-wa data-msg="Olá, Luan! Vim pelo site e quero falar sobre os planos Claro." href="#" target="_blank" rel="noopener">WhatsApp (44) 99769-2644</a>
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- POR QUE CNPJ -->
+      <section class="secao cinza" id="porque">
+        <div class="conteudo">
+          <p class="kicker">Por que CNPJ?</p>
+          <h2>No CNPJ, o valor fica fixo por 2 anos</h2>
+          <p class="intro">Você sabe quanto vai pagar durante 24 meses e consegue planejar o caixa da empresa.</p>
+          <div class="duas-col">
+            <div class="cartao">
+              <p class="rotulo-card">No CPF</p>
+              <h3>Em geral, o valor aumenta a cada 2 ou 3 meses.</h3>
+              <p>Fica difícil prever quanto você vai pagar no mês seguinte.</p>
+            </div>
+            <div class="cartao destaque">
+              <p class="rotulo-card">No CNPJ com a Claro</p>
+              <h3>Valor fixo por 24 meses.</h3>
+              <p>O valor do plano não sobe durante a fidelidade. Nas ofertas com desconto inicial, o valor depois do desconto já é informado na contratação.</p>
+            </div>
+          </div>
+          <div class="acoes">
+            <a class="btn btn-vermelho" href="#economizar">Ver quanto eu economizo</a>
+            <a class="btn btn-contorno" href="#contratar">Ver os planos</a>
+          </div>
+          <p class="nota">Condições conforme o plano contratado e a análise de elegibilidade e de crédito.</p>
+        </div>
+      </section>
+
+      <!-- CONTRATAR -->
+      <section class="secao" id="contratar">
+        <div class="conteudo">
+          <p class="kicker">Contratar</p>
+          <h2>Escolha o que você quer contratar</h2>
+          <p class="intro">Celular, internet fibra ou os dois juntos. Veja os planos e fale comigo pelo WhatsApp.</p>
+
+          <div class="servicos" role="group" aria-label="Tipo de serviço">
+            <button class="servico" data-servico="movel" aria-pressed="true">
+              <span class="ic"><svg><use href="#i-celular" /></svg></span>
+              <span><b>Celular</b><span>Planos Claro Pós</span></span>
+            </button>
+            <button class="servico" data-servico="fibra" aria-pressed="false">
+              <span class="ic"><svg><use href="#i-wifi" /></svg></span>
+              <span><b>Internet fibra</b><span>Wi-Fi para a empresa</span></span>
+            </button>
+            <button class="servico" data-servico="combo" aria-pressed="false">
+              <span class="ic"><svg><use href="#i-presente" /></svg></span>
+              <span><b>Combos</b><span>Fibra + celular</span></span>
+            </button>
+            <button class="servico" data-servico="solucao" aria-pressed="false">
+              <span class="ic"><svg><use href="#i-engrenagem" /></svg></span>
+              <span><b>Soluções</b><span>Microsoft 365 e outras</span></span>
+            </button>
+          </div>
+
+          <div id="bloco-operacao">
+            <p class="grupo-rotulo" style="margin-top:0">O que você quer fazer com a linha?</p>
+            <div class="operacoes" role="group" aria-label="Tipo de operação">
+              <button class="pill" data-operacao="portabilidade" aria-pressed="true">Portabilidade</button>
+              <button class="pill" data-operacao="transferencia" aria-pressed="false">CPF para CNPJ</button>
+              <button class="pill" data-operacao="linha-nova" aria-pressed="false">Linha nova</button>
+            </div>
+            <p class="op-desc" id="op-desc">Você traz o número de outra operadora para a Claro e continua com ele. Sujeito à análise de elegibilidade e de crédito.</p>
+          </div>
+
+          <div id="bloco-filtros">
+            <p class="grupo-rotulo" style="margin-top:0">Filtrar planos</p>
+            <div class="filtros">
+              <div class="campo">
+                <label for="f-ordenar">Ordenar por</label>
+                <select id="f-ordenar">
+                  <option value="preco">Menor preço</option>
+                  <option value="internet">Mais internet</option>
+                </select>
+              </div>
+              <div class="campo">
+                <label for="f-preco">Faixa de preço</label>
+                <select id="f-preco">
+                  <option value="todas">Todas</option>
+                  <option value="ate50">Até R$ 50</option>
+                  <option value="50a100">De R$ 50 a R$ 100</option>
+                  <option value="acima100">Acima de R$ 100</option>
+                </select>
+              </div>
+              <div class="campo">
+                <label for="f-internet">Internet mínima</label>
+                <select id="f-internet">
+                  <option value="0">Qualquer</option>
+                  <option value="30">30GB ou mais</option>
+                  <option value="70">70GB ou mais</option>
+                  <option value="100">100GB ou mais</option>
+                </select>
+              </div>
+              <div class="campo">
+                <label for="f-linhas">Quantidade de linhas</label>
+                <input type="number" id="f-linhas" min="1" max="99" value="1" inputmode="numeric" />
+              </div>
+            </div>
+          </div>
+
+          <p class="contagem" id="contagem"></p>
+          <div class="grade-planos" id="lista-planos"></div>
+        </div>
+      </section>
+
+      <!-- COMPARAR -->
+      <section class="secao cinza" id="comparar">
+        <div class="conteudo">
+          <p class="kicker">Comparar</p>
+          <h2>Compare até 3 planos</h2>
+          <p class="intro">Marque “Comparar” nos planos acima. As diferenças ficam destacadas aqui.</p>
+          <div id="comparar-area">
+            <div class="comparar-vazio">Nenhum plano selecionado ainda. Marque “Comparar” em dois ou três planos da mesma categoria, na seção Contratar.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ECONOMIZAR -->
+      <section class="secao" id="economizar">
+        <div class="conteudo">
+          <p class="kicker">Economizar ou migrar para CNPJ</p>
+          <h2>Quanto você economiza com a Claro?</h2>
+          <p class="intro">Conte como é a sua situação hoje. A conta soma o valor de cada mês, inclusive os meses de promoção.</p>
+
+          <div class="sim-grade">
+            <form class="sim-form" id="sim-form">
+              <div class="duas">
+                <div class="campo">
+                  <label for="s-linhas">Quantas linhas você tem?</label>
+                  <input type="number" id="s-linhas" min="1" max="99" value="1" inputmode="numeric" />
+                </div>
+                <div class="campo">
+                  <label for="s-valor">Quanto você paga por mês hoje? (R$)</label>
+                  <input type="text" id="s-valor" placeholder="Ex.: 350,00" inputmode="decimal" />
+                  <p class="ajuda">Some todas as linhas e, se for trocar, a internet.</p>
+                </div>
+              </div>
+              <div class="campo">
+                <label for="s-operadora">Operadora atual <span class="opcional">(opcional)</span></label>
+                <select id="s-operadora">
+                  <option value="">Prefiro não informar</option>
+                  <option>Vivo</option>
+                  <option>TIM</option>
+                  <option>Claro (CPF)</option>
+                  <option>Oi</option>
+                  <option>Outra</option>
+                </select>
+              </div>
+              <div class="campo">
+                <label for="s-movel">Plano de celular Claro</label>
+                <select id="s-movel"></select>
+              </div>
+              <div class="campo">
+                <label for="s-fibra">Internet fibra <span class="opcional">(opcional)</span></label>
+                <select id="s-fibra"></select>
+              </div>
+              <p class="grupo-rotulo">Comparar em</p>
+              <div class="radios">
+                <label><input type="radio" name="s-periodo" value="12" /> 12 meses</label>
+                <label><input type="radio" name="s-periodo" value="24" checked /> 24 meses</label>
+              </div>
+              <p class="grupo-rotulo">Tenho interesse em</p>
+              <div class="checks">
+                <label><input type="checkbox" id="s-int-port" /> Manter meus números</label>
+                <label><input type="checkbox" id="s-int-migrar" /> Migrar a titularidade de CPF para CNPJ</label>
+              </div>
+              <p class="erro escondido" id="sim-erro"></p>
+              <div class="acoes">
+                <button type="submit" class="btn btn-vermelho">
+                  <svg><use href="#i-calc" /></svg> Calcular minha economia
+                </button>
+              </div>
+            </form>
+            <div class="sim-resultado" id="sim-resultado">
+              <p class="placeholder">O resultado aparece aqui depois que você calcular.</p>
+            </div>
+          </div>
+
+          <p class="grupo-rotulo" style="margin-top:48px">Qual é o meu caso?</p>
+          <div class="casos">
+            <div class="caso"><b>Portabilidade</b><p>Você traz um número de outra operadora para a Claro e continua com ele.</p></div>
+            <div class="caso"><b>CPF para CNPJ</b><p>A linha já é Claro e passa do seu CPF para o CNPJ da empresa, mantendo o número.</p></div>
+            <div class="caso"><b>Nova contratação</b><p>Linha ou internet novas, no CNPJ da empresa.</p></div>
+            <div class="caso"><b>Renovação ou mudança de plano</b><p>Quem já é cliente pode trocar de plano. Eu verifico se há condições melhores.</p></div>
+          </div>
+          <p class="nota">Toda operação passa por análise de elegibilidade e de crédito antes da confirmação.</p>
+
+          <div class="fatura">
+            <h3>Prefere enviar a fatura?</h3>
+            <p>Mande a foto da sua fatura pelo WhatsApp e eu comparo para você, sem custo e sem compromisso.</p>
+            <a class="btn btn-verde" data-wa data-msg="Olá, Luan! Quero enviar a foto da minha fatura para você comparar com os planos Claro." href="#" target="_blank" rel="noopener">
+              <svg><use href="#i-whats" /></svg> Enviar minha fatura
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- BENEFÍCIOS -->
+      <section class="secao cinza" id="beneficios">
+        <div class="conteudo">
+          <p class="kicker">Benefícios</p>
+          <h2>O que vem com a Claro Empresas</h2>
+          <p class="intro">Veja o que já vem incluído, o que é desconto de parceiro e o que é contratação adicional.</p>
+          <div class="operacoes" role="group" aria-label="Filtrar benefícios" id="benef-filtros">
+            <button class="pill claro" data-bfiltro="todos" aria-pressed="true">Todos</button>
+            <button class="pill claro" data-bfiltro="conectividade" aria-pressed="false">Conectividade</button>
+            <button class="pill claro" data-bfiltro="vantagens" aria-pressed="false">Vantagens</button>
+            <button class="pill claro" data-bfiltro="servicos" aria-pressed="false">Serviços</button>
+            <button class="pill claro" data-bfiltro="atendimento" aria-pressed="false">Atendimento</button>
+          </div>
+          <div class="legenda">
+            <span class="tag tag-incluso">Incluso no plano</span>
+            <span class="tag tag-desconto">Desconto de parceiro</span>
+            <span class="tag tag-contratacao">Contratação adicional</span>
+          </div>
+          <div class="grade-benef" id="lista-beneficios"></div>
+          <p class="nota">Os benefícios variam conforme o plano. Descontos de parceiros dependem da oferta vigente.</p>
+        </div>
+      </section>
+
+      <!-- COBERTURA -->
+      <section class="secao" id="cobertura">
+        <div class="conteudo">
+          <p class="kicker">Cobertura</p>
+          <h2>A fibra chega à sua empresa?</h2>
+          <p class="intro">Informe o endereço e eu consulto a disponibilidade para você. O site não confirma cobertura sozinho.</p>
+          <form id="cob-form">
+            <div class="form-linha">
+              <div class="campo">
+                <label for="c-cep">CEP</label>
+                <input type="tel" id="c-cep" placeholder="Ex.: 87704-000" inputmode="numeric" autocomplete="postal-code" />
+              </div>
+              <div class="campo">
+                <label for="c-numero">Número</label>
+                <input type="text" id="c-numero" placeholder="Ex.: 123" inputmode="numeric" />
+              </div>
+              <div class="campo">
+                <label for="c-comp">Complemento <span class="opcional">(se tiver)</span></label>
+                <input type="text" id="c-comp" placeholder="Sala, bloco, referência…" />
+              </div>
+            </div>
+            <p class="erro escondido" id="cob-erro"></p>
+            <div class="acoes">
+              <button type="submit" class="btn btn-verde">
+                <svg><use href="#i-whats" /></svg> Consultar disponibilidade
+              </button>
+            </div>
+          </form>
+          <p class="nota">Ao consultar, o endereço é enviado só por WhatsApp, na conversa com o consultor. O site não guarda esses dados.</p>
+        </div>
+      </section>
+
+      <!-- INSTALAR -->
+      <section class="secao cinza" id="instalar">
+        <div class="conteudo">
+          <p class="kicker">Instale no celular</p>
+          <h2>Seu atendimento empresarial na palma da mão</h2>
+          <p class="intro">Adicione este site à tela inicial do seu celular e tenha acesso rápido aos planos, benefícios e atendimento sempre que precisar.</p>
+          <div class="duas-col">
+            <div class="cartao">
+              <h3 style="margin-bottom:14px">Android</h3>
+              <ol class="passos">
+                <li>Abra este site no <b>Chrome</b>.</li>
+                <li>Toque no menu <b>⋮</b> (três pontinhos), no canto da tela.</li>
+                <li>Escolha <b>Instalar app</b> ou <b>Adicionar à tela inicial</b>.</li>
+                <li>Confirme. O ícone aparece na sua tela inicial.</li>
+              </ol>
+            </div>
+            <div class="cartao">
+              <h3 style="margin-bottom:14px">iPhone</h3>
+              <ol class="passos">
+                <li>Abra este site no <b>Safari</b>.</li>
+                <li>Toque no ícone de <b>compartilhar</b> (quadrado com seta para cima).</li>
+                <li>Role e escolha <b>Adicionar à Tela de Início</b>. Se não aparecer, toque em “Ver mais”.</li>
+                <li>Toque em <b>Adicionar</b>. Pronto.</li>
+              </ol>
+            </div>
+          </div>
+          <p class="nota">Este é o site comercial instalável do atendimento, não o aplicativo oficial da Claro. Funciona também sem instalar.</p>
+        </div>
+      </section>
+
+      <!-- DÚVIDAS -->
+      <section class="secao" id="duvidas">
+        <div class="conteudo">
+          <p class="kicker">Dúvidas</p>
+          <h2>Perguntas frequentes</h2>
+          <div class="faq" id="faq"></div>
+        </div>
+      </section>
+
+      <!-- CTA FINAL -->
+      <section class="chamada">
+        <div class="conteudo">
+          <h2>Pronto para economizar?</h2>
+          <p>Fale comigo pelo WhatsApp e receba uma proposta personalizada.</p>
+          <a class="btn btn-verde" data-wa data-msg="Olá, Luan! Vim pelo site e quero uma proposta dos planos Claro para a minha empresa." href="#" target="_blank" rel="noopener">
+            <svg><use href="#i-whats" /></svg> Chamar no WhatsApp
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="conteudo">
+        <p class="nome-rodape">Luan · Revenda Autorizada Claro</p>
+        <p>Planos e valores sujeitos a análise de elegibilidade, de crédito e à disponibilidade. Valores mensais, em boleto, salvo indicação. Ofertas podem mudar sem aviso.</p>
+        <p>Este é um site de atendimento de revenda autorizada e não é o site oficial da Claro.</p>
+      </div>
+    </footer>
+
+    <div class="barra-comparar" id="barra-comparar" role="region" aria-label="Planos selecionados para comparar">
+      <span class="qtd" id="barra-qtd">0 planos selecionados</span>
+      <button class="limpar" id="barra-limpar">Limpar</button>
+      <a class="btn btn-vermelho" href="#comparar">Comparar</a>
+    </div>
+
+    <a class="flut-whats" data-wa data-msg="Olá, Luan! Vim pelo site e quero falar sobre os planos Claro." href="#" target="_blank" rel="noopener" aria-label="Falar com Luan no WhatsApp">
+      <svg><use href="#i-whats" /></svg> Falar com Luan
+    </a>
+
+    <script>
+    (function () {
+      "use strict";
+
+      var CONSULTOR = { nome: "Luan", whatsapp: "5544997692644", exibicao: "(44) 99769-2644" };
+
+      function waLink(msg) {
+        return "https://wa.me/" + CONSULTOR.whatsapp + "?text=" + encodeURIComponent(msg);
+      }
+      function fmt(v) {
+        return "R$ " + v.toFixed(2).replace(".", ",").replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+      }
+      function $(s, r) { return (r || document).querySelector(s); }
+      function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+
+      /* Links fixos de WhatsApp */
+      $$("[data-wa]").forEach(function (a) {
+        a.setAttribute("href", waLink(a.getAttribute("data-msg") || ("Olá, " + CONSULTOR.nome + "! Vim pelo site e quero falar sobre os planos Claro.")));
+      });
+
+      /* Menu mobile */
+      var btnMenu = $("#btn-menu"), menu = $("#menu");
+      btnMenu.addEventListener("click", function () {
+        var aberto = menu.classList.toggle("aberto");
+        btnMenu.setAttribute("aria-expanded", aberto ? "true" : "false");
+      });
+      $$("#menu a").forEach(function (a) {
+        a.addEventListener("click", function () { menu.classList.remove("aberto"); btnMenu.setAttribute("aria-expanded", "false"); });
+      });
+
+      /* ---------------- Dados (mesmos planos e valores do catálogo da revenda) ---------------- */
+      var BENEF_NOMES = {
+        "gestor": "Gestor Online", "banca": "Claro banca", "skeelo": "Skeelo", "recados": "Claro recados",
+        "monitor": "Claro monitor", "mcafee": "Proteção digital McAfee", "whatsapp-waze": "WhatsApp e Waze sem descontar da franquia",
+        "passaporte": "Claro Passaporte Américas", "cloud": "Cloud 1,5TB", "wifi-plus": "Wi-Fi Plus", "wifi6": "Wi-Fi 6",
+        "mcafee3": "McAfee para 3 dispositivos", "mcafee5": "McAfee para 5 dispositivos",
+        "suporte-4h": "Suporte técnico em até 4 horas", "instalacao-24h": "Instalação em até 24 horas",
+        "central-10621": "Central exclusiva 10621", "mega-bonus": "+50GB de Mega Bônus", "m365": "Microsoft 365"
+      };
+
+      var PLANOS = [
+        { id:"pos-10-port", nome:"Claro Pós 10GB (portabilidade)", categoria:"movel", franquiaGB:10, bonusGB:0, megaBonusGB:0, totalGB:10, valorMensal:29.99, promocao:null, pagamento:"Fatura mensal, por linha", fidelidade:"24 meses, com valor fixo", selo:"Portabilidade", beneficios:["gestor","banca","recados","monitor","mcafee","whatsapp-waze"], restricoes:"Oferta exclusiva para linhas que chegam por portabilidade. Exclusivo para CNPJ. Sujeito à análise de elegibilidade e de crédito." },
+        { id:"pos-20", nome:"Claro Pós 20GB", categoria:"movel", franquiaGB:20, bonusGB:0, megaBonusGB:0, totalGB:20, valorMensal:34.99, promocao:null, pagamento:"Fatura mensal, por linha", fidelidade:"24 meses, com valor fixo", selo:"Oferta especial", beneficios:["gestor","skeelo","recados","monitor","mcafee","whatsapp-waze"], restricoes:"Exclusivo para CNPJ e MEI. Sujeito à análise de elegibilidade e de crédito." },
+        { id:"pos-30", nome:"Claro Pós 30GB", categoria:"movel", franquiaGB:15, bonusGB:15, megaBonusGB:0, totalGB:30, valorMensal:44.99, promocao:null, pagamento:"Fatura mensal, por linha", fidelidade:"24 meses, com valor fixo", selo:"Oferta especial", beneficios:["gestor","banca","skeelo","recados","monitor","mcafee","whatsapp-waze"], restricoes:"Exclusivo para CNPJ e MEI. Sujeito à análise de elegibilidade e de crédito." },
+        { id:"pos-80", nome:"Claro Pós 80GB", categoria:"movel", franquiaGB:25, bonusGB:55, megaBonusGB:0, totalGB:80, valorMensal:54.99, promocao:null, pagamento:"Fatura mensal, por linha", fidelidade:"24 meses, com valor fixo", selo:"Oferta especial", beneficios:["gestor","banca","skeelo","recados","monitor","mcafee","whatsapp-waze"], restricoes:"Exclusivo para CNPJ e MEI. Sujeito à análise de elegibilidade e de crédito." },
+        { id:"pos-70", nome:"Claro Pós 70GB", categoria:"movel", franquiaGB:50, bonusGB:20, megaBonusGB:0, totalGB:70, valorMensal:74.99, promocao:null, pagamento:"Fatura mensal, por linha", fidelidade:"24 meses, com valor fixo", selo:"", beneficios:["gestor","banca","skeelo","recados","monitor","mcafee","whatsapp-waze","passaporte"], restricoes:"Exclusivo para CNPJ e MEI. Sujeito à análise de elegibilidade e de crédito." },
+        { id:"pos-100", nome:"Claro Pós 100GB", categoria:"movel", franquiaGB:80, bonusGB:20, megaBonusGB:0, totalGB:100, valorMensal:89.99, promocao:null, pagamento:"Fatura mensal, por linha", fidelidade:"24 meses, com valor fixo", selo:"", beneficios:["gestor","banca","skeelo","recados","monitor","mcafee","whatsapp-waze","passaporte"], restricoes:"Exclusivo para CNPJ e MEI. Sujeito à análise de elegibilidade e de crédito." },
+        { id:"pos-150", nome:"Claro Pós 150GB", categoria:"movel", franquiaGB:150, bonusGB:0, megaBonusGB:0, totalGB:150, valorMensal:149.99, promocao:null, pagamento:"Fatura mensal, por linha", fidelidade:"24 meses, com valor fixo", selo:"", beneficios:["gestor","banca","skeelo","recados","monitor","mcafee","whatsapp-waze","passaporte","cloud"], restricoes:"Exclusivo para CNPJ e MEI. Sujeito à análise de elegibilidade e de crédito." },
+
+        { id:"fibra-400", nome:"Claro fibra 400 Mega", categoria:"fibra", subtitulo:"Wi-Fi Plus", velocidadeMega:400, valorMensal:79.90, promocao:null, pagamento:"Boleto. R$ 5,00 de desconto no débito automático com fatura digital.", fidelidade:"24 meses, sem taxa de adesão", selo:"", beneficios:["wifi-plus","mcafee3","skeelo","suporte-4h","instalacao-24h","central-10621"], restricoes:"Exclusivo para CNPJ. Sujeito à disponibilidade no endereço e à análise de elegibilidade." },
+        { id:"fibra-600", nome:"Claro fibra 600 Mega", categoria:"fibra", subtitulo:"Wi-Fi Plus", velocidadeMega:600, valorMensal:29.90, promocao:{ meses:3, valorDepois:99.90 }, pagamento:"Boleto. R$ 5,00 de desconto no débito automático com fatura digital.", fidelidade:"24 meses, sem taxa de adesão", selo:"Oferta", beneficios:["wifi-plus","mcafee3","skeelo","banca","suporte-4h","instalacao-24h","central-10621"], restricoes:"Exclusivo para CNPJ. Sujeito à disponibilidade no endereço e à análise de elegibilidade." },
+        { id:"fibra-800", nome:"Claro fibra 800 Mega", categoria:"fibra", subtitulo:"Wi-Fi 6", velocidadeMega:800, valorMensal:99.90, promocao:null, pagamento:"Boleto. R$ 5,00 de desconto no débito automático com fatura digital.", fidelidade:"24 meses, sem taxa de adesão", selo:"", beneficios:["wifi6","mcafee5","skeelo","banca","suporte-4h","instalacao-24h","central-10621"], restricoes:"Exclusivo para CNPJ. Sujeito à disponibilidade no endereço e à análise de elegibilidade." },
+        { id:"fibra-1g", nome:"Claro fibra 1 Giga", categoria:"fibra", subtitulo:"Wi-Fi 6", velocidadeMega:1000, valorMensal:149.90, promocao:null, pagamento:"Boleto. R$ 5,00 de desconto no débito automático com fatura digital.", fidelidade:"24 meses, sem taxa de adesão", selo:"", beneficios:["wifi6","mcafee5","skeelo","m365","suporte-4h","instalacao-24h","central-10621"], restricoes:"Exclusivo para CNPJ. Sujeito à disponibilidade no endereço e à análise de elegibilidade." },
+
+        { id:"combo-600-20", nome:"600 Mega + Claro Pós 20GB", categoria:"combo", subtitulo:"Wi-Fi Plus", velocidadeMega:600, franquiaGB:20, bonusGB:0, megaBonusGB:50, totalGB:70, valorMensal:64.89, promocao:{ meses:3, valorDepois:124.89 }, pagamento:"Boleto. R$ 5,00 de desconto no débito automático com fatura digital.", fidelidade:"24 meses", selo:"Oferta especial", beneficios:["wifi-plus","mega-bonus","gestor","mcafee","mcafee3","banca","skeelo","recados","monitor","whatsapp-waze","suporte-4h","instalacao-24h","central-10621"], restricoes:"Internet fibra + 1 linha Claro Pós. Exclusivo para CNPJ. Sujeito à disponibilidade no endereço e à análise de elegibilidade." },
+        { id:"combo-600-30", nome:"600 Mega + Claro Pós 30GB", categoria:"combo", subtitulo:"Wi-Fi Plus", velocidadeMega:600, franquiaGB:15, bonusGB:15, megaBonusGB:50, totalGB:80, valorMensal:74.89, promocao:{ meses:3, valorDepois:134.89 }, pagamento:"Boleto. R$ 5,00 de desconto no débito automático com fatura digital.", fidelidade:"24 meses", selo:"Oferta especial", beneficios:["wifi-plus","mega-bonus","gestor","mcafee","mcafee3","banca","skeelo","recados","monitor","whatsapp-waze","suporte-4h","instalacao-24h","central-10621"], restricoes:"Internet fibra + 1 linha Claro Pós. Exclusivo para CNPJ. Sujeito à disponibilidade no endereço e à análise de elegibilidade." },
+        { id:"combo-600-80", nome:"600 Mega + Claro Pós 80GB", categoria:"combo", subtitulo:"Wi-Fi Plus", velocidadeMega:600, franquiaGB:25, bonusGB:55, megaBonusGB:50, totalGB:130, valorMensal:84.89, promocao:{ meses:3, valorDepois:144.89 }, pagamento:"Boleto. R$ 5,00 de desconto no débito automático com fatura digital.", fidelidade:"24 meses", selo:"Oferta especial", beneficios:["wifi-plus","mega-bonus","gestor","mcafee","mcafee3","banca","skeelo","recados","monitor","whatsapp-waze","suporte-4h","instalacao-24h","central-10621"], restricoes:"Internet fibra + 1 linha Claro Pós. Exclusivo para CNPJ. Sujeito à disponibilidade no endereço e à análise de elegibilidade." },
+        { id:"combo-600-100", nome:"600 Mega + Claro Pós 100GB", categoria:"combo", subtitulo:"Wi-Fi Plus", velocidadeMega:600, franquiaGB:80, bonusGB:20, megaBonusGB:50, totalGB:150, valorMensal:119.89, promocao:{ meses:3, valorDepois:179.89 }, pagamento:"Boleto. R$ 5,00 de desconto no débito automático com fatura digital.", fidelidade:"24 meses", selo:"Oferta especial", beneficios:["wifi-plus","mega-bonus","gestor","mcafee","mcafee3","banca","skeelo","recados","monitor","whatsapp-waze","passaporte","suporte-4h","instalacao-24h","central-10621"], restricoes:"Internet fibra + 1 linha Claro Pós. Exclusivo para CNPJ. Sujeito à disponibilidade no endereço e à análise de elegibilidade." },
+        { id:"combo-600-150", nome:"600 Mega + Claro Pós 150GB", categoria:"combo", subtitulo:"Wi-Fi Plus", velocidadeMega:600, franquiaGB:150, bonusGB:0, megaBonusGB:50, totalGB:200, valorMensal:179.89, promocao:{ meses:3, valorDepois:239.89 }, pagamento:"Boleto. R$ 5,00 de desconto no débito automático com fatura digital.", fidelidade:"24 meses", selo:"Oferta especial", beneficios:["wifi-plus","mega-bonus","gestor","mcafee","mcafee3","banca","skeelo","recados","monitor","whatsapp-waze","passaporte","cloud","suporte-4h","instalacao-24h","central-10621"], restricoes:"Internet fibra + 1 linha Claro Pós. Exclusivo para CNPJ. Sujeito à disponibilidade no endereço e à análise de elegibilidade." },
+        { id:"combo-800-20", nome:"800 Mega + Claro Pós 20GB", categoria:"combo", subtitulo:"Wi-Fi 6", velocidadeMega:800, franquiaGB:20, bonusGB:0, megaBonusGB:50, totalGB:70, valorMensal:134.89, promocao:null, pagamento:"Boleto. R$ 5,00 de desconto no débito automático com fatura digital.", fidelidade:"24 meses", selo:"Oferta especial", beneficios:["wifi6","mega-bonus","gestor","mcafee","mcafee5","banca","skeelo","recados","monitor","whatsapp-waze","suporte-4h","instalacao-24h","central-10621"], restricoes:"Internet fibra + 1 linha Claro Pós. Exclusivo para CNPJ. Sujeito à disponibilidade no endereço e à análise de elegibilidade." },
+        { id:"combo-800-30", nome:"800 Mega + Claro Pós 30GB", categoria:"combo", subtitulo:"Wi-Fi 6", velocidadeMega:800, franquiaGB:15, bonusGB:15, megaBonusGB:50, totalGB:80, valorMensal:144.89, promocao:null, pagamento:"Boleto. R$ 5,00 de desconto no débito automático com fatura digital.", fidelidade:"24 meses", selo:"Oferta especial", beneficios:["wifi6","mega-bonus","gestor","mcafee","mcafee5","banca","skeelo","recados","monitor","whatsapp-waze","suporte-4h","instalacao-24h","central-10621"], restricoes:"Internet fibra + 1 linha Claro Pós. Exclusivo para CNPJ. Sujeito à disponibilidade no endereço e à análise de elegibilidade." },
+        { id:"combo-800-80", nome:"800 Mega + Claro Pós 80GB", categoria:"combo", subtitulo:"Wi-Fi 6", velocidadeMega:800, franquiaGB:25, bonusGB:55, megaBonusGB:50, totalGB:130, valorMensal:154.89, promocao:null, pagamento:"Boleto. R$ 5,00 de desconto no débito automático com fatura digital.", fidelidade:"24 meses", selo:"Oferta especial", beneficios:["wifi6","mega-bonus","gestor","mcafee","mcafee5","banca","skeelo","recados","monitor","whatsapp-waze","suporte-4h","instalacao-24h","central-10621"], restricoes:"Internet fibra + 1 linha Claro Pós. Exclusivo para CNPJ. Sujeito à disponibilidade no endereço e à análise de elegibilidade." },
+        { id:"combo-800-100", nome:"800 Mega + Claro Pós 100GB", categoria:"combo", subtitulo:"Wi-Fi 6", velocidadeMega:800, franquiaGB:80, bonusGB:20, megaBonusGB:50, totalGB:150, valorMensal:189.89, promocao:null, pagamento:"Boleto. R$ 5,00 de desconto no débito automático com fatura digital.", fidelidade:"24 meses", selo:"Oferta especial", beneficios:["wifi6","mega-bonus","gestor","mcafee","mcafee5","banca","skeelo","recados","monitor","whatsapp-waze","passaporte","suporte-4h","instalacao-24h","central-10621"], restricoes:"Internet fibra + 1 linha Claro Pós. Exclusivo para CNPJ. Sujeito à disponibilidade no endereço e à análise de elegibilidade." },
+        { id:"combo-800-150", nome:"800 Mega + Claro Pós 150GB", categoria:"combo", subtitulo:"Wi-Fi 6", velocidadeMega:800, franquiaGB:150, bonusGB:0, megaBonusGB:50, totalGB:200, valorMensal:249.89, promocao:null, pagamento:"Boleto. R$ 5,00 de desconto no débito automático com fatura digital.", fidelidade:"24 meses", selo:"Oferta especial", beneficios:["wifi6","mega-bonus","gestor","mcafee","mcafee5","banca","skeelo","recados","monitor","whatsapp-waze","passaporte","cloud","suporte-4h","instalacao-24h","central-10621"], restricoes:"Internet fibra + 1 linha Claro Pós. Exclusivo para CNPJ. Sujeito à disponibilidade no endereço e à análise de elegibilidade." },
+        { id:"combo-1g-20", nome:"1 Giga + Claro Pós 20GB", categoria:"combo", subtitulo:"Wi-Fi 6", velocidadeMega:1000, franquiaGB:20, bonusGB:0, megaBonusGB:50, totalGB:70, valorMensal:184.89, promocao:null, pagamento:"Boleto. R$ 5,00 de desconto no débito automático com fatura digital.", fidelidade:"24 meses", selo:"Oferta especial", beneficios:["wifi6","mega-bonus","gestor","mcafee","mcafee5","skeelo","recados","monitor","whatsapp-waze","m365","suporte-4h","instalacao-24h","central-10621"], restricoes:"Internet fibra + 1 linha Claro Pós. Exclusivo para CNPJ. Sujeito à disponibilidade no endereço e à análise de elegibilidade." },
+        { id:"combo-1g-30", nome:"1 Giga + Claro Pós 30GB", categoria:"combo", subtitulo:"Wi-Fi 6", velocidadeMega:1000, franquiaGB:15, bonusGB:15, megaBonusGB:50, totalGB:80, valorMensal:194.89, promocao:null, pagamento:"Boleto. R$ 5,00 de desconto no débito automático com fatura digital.", fidelidade:"24 meses", selo:"Oferta especial", beneficios:["wifi6","mega-bonus","gestor","mcafee","mcafee5","banca","skeelo","recados","monitor","whatsapp-waze","m365","suporte-4h","instalacao-24h","central-10621"], restricoes:"Internet fibra + 1 linha Claro Pós. Exclusivo para CNPJ. Sujeito à disponibilidade no endereço e à análise de elegibilidade." },
+        { id:"combo-1g-80", nome:"1 Giga + Claro Pós 80GB", categoria:"combo", subtitulo:"Wi-Fi 6", velocidadeMega:1000, franquiaGB:25, bonusGB:55, megaBonusGB:50, totalGB:130, valorMensal:204.89, promocao:null, pagamento:"Boleto. R$ 5,00 de desconto no débito automático com fatura digital.", fidelidade:"24 meses", selo:"Oferta especial", beneficios:["wifi6","mega-bonus","gestor","mcafee","mcafee5","banca","skeelo","recados","monitor","whatsapp-waze","m365","suporte-4h","instalacao-24h","central-10621"], restricoes:"Internet fibra + 1 linha Claro Pós. Exclusivo para CNPJ. Sujeito à disponibilidade no endereço e à análise de elegibilidade." },
+        { id:"combo-1g-100", nome:"1 Giga + Claro Pós 100GB", categoria:"combo", subtitulo:"Wi-Fi 6", velocidadeMega:1000, franquiaGB:80, bonusGB:20, megaBonusGB:50, totalGB:150, valorMensal:239.89, promocao:null, pagamento:"Boleto. R$ 5,00 de desconto no débito automático com fatura digital.", fidelidade:"24 meses", selo:"Oferta especial", beneficios:["wifi6","mega-bonus","gestor","mcafee","mcafee5","banca","skeelo","recados","monitor","whatsapp-waze","passaporte","m365","suporte-4h","instalacao-24h","central-10621"], restricoes:"Internet fibra + 1 linha Claro Pós. Exclusivo para CNPJ. Sujeito à disponibilidade no endereço e à análise de elegibilidade." },
+        { id:"combo-1g-150", nome:"1 Giga + Claro Pós 150GB", categoria:"combo", subtitulo:"Wi-Fi 6", velocidadeMega:1000, franquiaGB:150, bonusGB:0, megaBonusGB:50, totalGB:200, valorMensal:299.89, promocao:null, pagamento:"Boleto. R$ 5,00 de desconto no débito automático com fatura digital.", fidelidade:"24 meses", selo:"Oferta especial", beneficios:["wifi6","mega-bonus","gestor","mcafee","mcafee5","banca","skeelo","recados","monitor","whatsapp-waze","passaporte","cloud","m365","suporte-4h","instalacao-24h","central-10621"], restricoes:"Internet fibra + 1 linha Claro Pós. Exclusivo para CNPJ. Sujeito à disponibilidade no endereço e à análise de elegibilidade." },
+
+        { id:"sol-m365", nome:"Microsoft 365", categoria:"solucao", subtitulo:"E-mail, pacote Office e Teams para a equipe", valorMensal:null, promocao:null, pagamento:"Sob consulta", fidelidade:"Conforme o serviço", selo:"", beneficios:["m365"], restricoes:"Valores e condições confirmados no atendimento." },
+        { id:"sol-gestao", nome:"Gestão de linhas", categoria:"solucao", subtitulo:"Gestor Online, Claro recados e Claro monitor", valorMensal:null, promocao:null, pagamento:"Sob consulta", fidelidade:"Conforme o serviço", selo:"", beneficios:["gestor","recados","monitor"], restricoes:"Valores e condições confirmados no atendimento." },
+        { id:"sol-seguranca", nome:"Proteção digital", categoria:"solucao", subtitulo:"Antivírus McAfee com VPN para os aparelhos", valorMensal:null, promocao:null, pagamento:"Sob consulta", fidelidade:"Conforme o serviço", selo:"", beneficios:["mcafee"], restricoes:"Valores e condições confirmados no atendimento." }
+      ];
+      var porId = {};
+      PLANOS.forEach(function (p) { porId[p.id] = p; });
+
+      var BENEFICIOS = [
+        { id:"whatsapp-waze", nome:"WhatsApp e Waze sem descontar da franquia", categoria:"conectividade", tipo:"incluso", icone:"i-chat", explicacao:"Você usa o WhatsApp (mensagens, chamadas de voz e vídeo) e o Waze sem gastar a internet do plano.", aplicabilidade:"Planos Claro Pós para empresas e combos.", condicoes:"Conforme as regras do plano contratado." },
+        { id:"5g", nome:"Tecnologia 5G", categoria:"conectividade", tipo:"incluso", icone:"i-sinal", explicacao:"Internet móvel mais rápida onde a rede 5G da Claro estiver disponível.", aplicabilidade:"Planos Claro Pós.", condicoes:"Depende da cobertura 5G no local e de aparelho compatível." },
+        { id:"passaporte", nome:"Claro Passaporte Américas", categoria:"conectividade", tipo:"incluso", icone:"i-aviao", explicacao:"5GB de internet para usar nas Américas, como se estivesse no Brasil, sem custo extra.", aplicabilidade:"Claro Pós 70GB, 100GB e 150GB.", condicoes:"Países e regras conforme o regulamento do serviço." },
+        { id:"mega-bonus", nome:"+50GB de Mega Bônus", categoria:"conectividade", tipo:"incluso", icone:"i-presente", explicacao:"Quem contrata Claro fibra e Claro Pós juntos ganha 50GB a mais, que podem ser compartilhados entre as linhas pelo Gestor Online.", aplicabilidade:"Combos de internet fibra + Claro Pós.", condicoes:"Vale para a oferta vigente de convergência." },
+        { id:"wifi-plus", nome:"Wi-Fi Plus", categoria:"conectividade", tipo:"incluso", icone:"i-wifi", explicacao:"Mais alcance e desempenho do sinal nos ambientes da empresa.", aplicabilidade:"Claro fibra 400 e 600 Mega.", condicoes:"Equipamento sem cobrança, conforme o contrato." },
+        { id:"wifi6", nome:"Wi-Fi 6", categoria:"conectividade", tipo:"incluso", icone:"i-wifi", explicacao:"Mais velocidade, menos travamento e mais aparelhos conectados ao mesmo tempo.", aplicabilidade:"Claro fibra 800 Mega e 1 Giga.", condicoes:"Equipamento sem cobrança, conforme o contrato." },
+        { id:"claro-clube", nome:"Claro Clube para Empresas", categoria:"vantagens", tipo:"desconto", icone:"i-presente", explicacao:"Descontos e vantagens de marcas parceiras para o cliente, a equipe e o negócio.", aplicabilidade:"Todo cliente Claro Empresas.", condicoes:"Acesso pela área logada do Minha Claro Empresas. Parceiros e ofertas mudam com o tempo." },
+        { id:"wellhub", nome:"Wellhub (antigo Gympass)", categoria:"vantagens", tipo:"desconto", icone:"i-coracao", explicacao:"Até 40% de desconto no Wellhub para cuidar da saúde e do bem-estar da equipe.", aplicabilidade:"Clientes Claro Empresas, pelo Claro Clube.", condicoes:"Desconto de parceiro, não é gratuito. Percentual e prazo conforme a oferta vigente." },
+        { id:"gestor", nome:"Gestor Online", categoria:"servicos", tipo:"incluso", icone:"i-engrenagem", explicacao:"Gerencie as linhas da empresa e compartilhe internet entre elas.", aplicabilidade:"Planos Claro Pós.", condicoes:"Conforme o plano." },
+        { id:"recados", nome:"Claro recados", categoria:"servicos", tipo:"incluso", icone:"i-chat", explicacao:"Gestão de recados e chamadas.", aplicabilidade:"Planos Claro Pós.", condicoes:"Conforme o plano." },
+        { id:"monitor", nome:"Claro monitor", categoria:"servicos", tipo:"incluso", icone:"i-escudo", explicacao:"Gestão e segurança dos aparelhos da empresa.", aplicabilidade:"Planos Claro Pós.", condicoes:"Conforme o plano." },
+        { id:"mcafee", nome:"Proteção digital McAfee", categoria:"servicos", tipo:"incluso", icone:"i-escudo", explicacao:"Antivírus e VPN para os aparelhos.", aplicabilidade:"Planos Claro Pós.", condicoes:"Número de dispositivos conforme o plano." },
+        { id:"mcafee3", nome:"McAfee para 3 dispositivos", categoria:"servicos", tipo:"incluso", icone:"i-escudo", explicacao:"Antivírus e VPN para até 3 dispositivos.", aplicabilidade:"Claro fibra 400 e 600 Mega.", condicoes:"Conforme o plano." },
+        { id:"mcafee5", nome:"McAfee para 5 dispositivos", categoria:"servicos", tipo:"incluso", icone:"i-escudo", explicacao:"Antivírus e VPN para até 5 dispositivos.", aplicabilidade:"Claro fibra 800 Mega e 1 Giga.", condicoes:"Conforme o plano." },
+        { id:"skeelo", nome:"Skeelo", categoria:"servicos", tipo:"incluso", icone:"i-livro", explicacao:"Audiobooks dos livros mais vendidos.", aplicabilidade:"Planos Claro Pós e Claro fibra.", condicoes:"Conforme o plano." },
+        { id:"banca", nome:"Claro banca", categoria:"servicos", tipo:"incluso", icone:"i-livro", explicacao:"Revistas e jornais digitais.", aplicabilidade:"Claro Pós 30GB ou mais e Claro fibra 600 Mega ou mais.", condicoes:"Conforme o plano." },
+        { id:"cloud", nome:"Cloud 1,5TB", categoria:"servicos", tipo:"incluso", icone:"i-nuvem", explicacao:"Armazenamento em nuvem para os arquivos da empresa.", aplicabilidade:"Claro Pós 150GB.", condicoes:"Conforme o plano." },
+        { id:"m365", nome:"Microsoft 365", categoria:"servicos", tipo:"contratacao", icone:"i-nuvem", explicacao:"E-mail, pacote Office e Teams na nuvem.", aplicabilidade:"Claro fibra 1 Giga inclui; nos demais, contratação adicional.", condicoes:"Serviço pago, valores sob consulta." },
+        { id:"central-10621", nome:"Central exclusiva 10621", categoria:"atendimento", tipo:"incluso", icone:"i-fone", explicacao:"Central de atendimento Claro Empresas para clientes de internet fibra.", aplicabilidade:"Claro fibra.", condicoes:"Atendimento da Claro." },
+        { id:"suporte-4h", nome:"Suporte técnico em até 4 horas", categoria:"atendimento", tipo:"incluso", icone:"i-engrenagem", explicacao:"Atendimento técnico para a sua internet fibra.", aplicabilidade:"Claro fibra.", condicoes:"Prazo conforme as regras do serviço." },
+        { id:"instalacao-24h", nome:"Instalação em até 24 horas", categoria:"atendimento", tipo:"incluso", icone:"i-engrenagem", explicacao:"Instalação rápida depois do contrato gerado, sem taxa de adesão na fidelidade de 24 meses.", aplicabilidade:"Claro fibra.", condicoes:"Contada a partir da geração do contrato. Sujeita à disponibilidade." },
+        { id:"minha-claro", nome:"Minha Claro Empresas", categoria:"atendimento", tipo:"incluso", icone:"i-celular", explicacao:"Área do cliente para acompanhar e gerenciar os serviços e acessar o Claro Clube.", aplicabilidade:"Todo cliente Claro Empresas.", condicoes:"Acesso com login do administrador." }
+      ];
+
+      var FAQ = [
+        ["Vou perder meu número na portabilidade?", "Não. Na portabilidade você continua com o mesmo número, só muda a operadora para a Claro."],
+        ["Qual a diferença entre portabilidade e transferência de CPF para CNPJ?", "Na portabilidade você traz o número de outra operadora para a Claro. Na transferência de titularidade a linha já é Claro e passa do seu CPF para o CNPJ da empresa, mantendo o número. Cada caso passa por análise de elegibilidade."],
+        ["Posso passar minha linha do CPF para o CNPJ?", "Em geral sim, sujeito à análise. Eu te passo a lista de documentos e acompanho a transferência. Você continua com o mesmo número, agora no plano da empresa."],
+        ["Por que vale a pena ter a linha no CNPJ?", "No CNPJ o valor do plano fica fixo durante os 24 meses de fidelidade, então você consegue planejar o gasto da empresa. No CPF, em geral, o valor aumenta a cada 2 ou 3 meses. Nas ofertas com desconto inicial, o valor depois do desconto já é informado na contratação."],
+        ["Sou MEI. Posso contratar os planos para empresas?", "Sim. O MEI tem CNPJ e pode contratar os planos Claro Pós para empresas, sujeito à análise de crédito."],
+        ["Os planos têm fidelidade?", "Sim, a fidelidade é de 24 meses. Isso garante que o valor do seu plano fique o mesmo, sem aumentar. Nas ofertas com desconto nos primeiros meses, o valor promocional vale pelo período indicado no plano."],
+        ["O que é o bônus de internet?", "É uma franquia extra de uso livre que soma à franquia do plano. Por exemplo, o Claro Pós 80GB tem 25GB do plano e 55GB de bônus. Já o Mega Bônus de 50GB vem nos combos de fibra com Claro Pós e pode ser compartilhado entre as linhas."],
+        ["A internet Wi-Fi está disponível no meu endereço?", "Depende da cobertura da Claro na sua região. Use o campo de cobertura desta página ou me mande o CEP da empresa pelo WhatsApp que eu consulto para você."],
+        ["Como funciona a análise gratuita?", "Você me informa quanto paga hoje e quantas linhas tem, ou envia a foto da fatura pelo WhatsApp. Eu comparo com os planos Claro e mostro a diferença. Não tem custo nem compromisso."],
+        ["Como contrato?", "Escolha o plano e fale comigo pelo WhatsApp. Eu faço o cadastro, te passo os documentos necessários e acompanho até a linha ou a internet funcionar."],
+        ["Como é o atendimento?", "Você é atendido diretamente por um consultor de Revenda Autorizada Claro pelo WhatsApp. Para internet fibra, a Claro também tem a central exclusiva de empresas, o 10621."]
+      ];
+
+      /* ---------------- Contratar ---------------- */
+      var estado = { servico: "movel", operacao: "portabilidade", comparar: [] };
+      var OP_DESCS = {
+        "portabilidade": "Você traz o número de outra operadora para a Claro e continua com ele. Sujeito à análise de elegibilidade e de crédito.",
+        "transferencia": "A linha já é Claro e passa do seu CPF para o CNPJ da empresa, mantendo o número. Sujeito à análise de elegibilidade e de crédito.",
+        "linha-nova": "Linha nova no CNPJ da empresa, com um número novo. Sujeito à análise de elegibilidade e de crédito."
+      };
+      var OP_ROTULOS = { "portabilidade": "portabilidade", "transferencia": "transferência de CPF para CNPJ", "linha-nova": "linha nova" };
+      var CAT_ROTULOS = { movel: "telefonia móvel", fibra: "internet fibra", combo: "combos (fibra + celular)", solucao: "soluções" };
+      var FAMILIAS = { movel: "Claro Pós", fibra: "Claro fibra", combo: "Combo", solucao: "Soluções" };
+
+      function esc(s) {
+        return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+      }
+      function tituloGrande(p) {
+        if (p.categoria === "movel") return p.totalGB + "<small>GB</small>";
+        if (p.categoria === "fibra") return p.velocidadeMega >= 1000 ? "1<small> Giga</small>" : p.velocidadeMega + "<small> Mega</small>";
+        if (p.categoria === "combo") return esc(p.nome);
+        return esc(p.nome);
+      }
+      function detalheGB(p) {
+        if (p.categoria === "movel") {
+          return p.bonusGB > 0 ? (p.franquiaGB + "GB do plano + " + p.bonusGB + "GB de bônus") : (p.totalGB + "GB do plano");
+        }
+        if (p.categoria === "fibra") return esc(p.subtitulo || "");
+        if (p.categoria === "combo") {
+          var partes = [p.franquiaGB + "GB do plano"];
+          if (p.bonusGB > 0) partes.push(p.bonusGB + "GB de bônus");
+          if (p.megaBonusGB > 0) partes.push(p.megaBonusGB + "GB de Mega Bônus");
+          return esc(p.subtitulo + " · Celular com " + partes.join(" + ") + " (" + p.totalGB + "GB no total)");
+        }
+        return esc(p.subtitulo || "");
+      }
+      function msgPlano(p) {
+        var preco = p.valorMensal != null ? " (" + fmt(p.valorMensal) + "/mês)" : "";
+        var op = p.categoria === "movel" ? " Quero fazer " + OP_ROTULOS[estado.operacao] + "." : "";
+        return "Olá, " + CONSULTOR.nome + "! Vim pelo site e tenho interesse no plano " + p.nome + preco + "." + op;
+      }
+
+      function renderPlanos() {
+        var ordenar = $("#f-ordenar").value;
+        var faixa = $("#f-preco").value;
+        var minGB = parseInt($("#f-internet").value, 10) || 0;
+        var linhas = Math.max(1, parseInt($("#f-linhas").value, 10) || 1);
+
+        var lista = PLANOS.filter(function (p) { return p.categoria === estado.servico; });
+        if (estado.servico !== "solucao") {
+          lista = lista.filter(function (p) {
+            if (p.valorMensal == null) return true;
+            if (faixa === "ate50" && p.valorMensal > 50) return false;
+            if (faixa === "50a100" && (p.valorMensal <= 50 || p.valorMensal > 100)) return false;
+            if (faixa === "acima100" && p.valorMensal <= 100) return false;
+            return true;
+          });
+          if (estado.servico !== "fibra") {
+            lista = lista.filter(function (p) { return (p.totalGB || 0) >= minGB; });
+          }
+          lista.sort(function (a, b) {
+            if (ordenar === "internet") return (b.totalGB || b.velocidadeMega || 0) - (a.totalGB || a.velocidadeMega || 0);
+            return (a.valorMensal || 0) - (b.valorMensal || 0);
+          });
+        }
+
+        $("#contagem").textContent = estado.servico === "solucao"
+          ? lista.length + " soluções para a empresa."
+          : lista.length + (lista.length === 1 ? " plano em " : " planos em ") + CAT_ROTULOS[estado.servico] + ".";
+
+        var html = "";
+        if (!lista.length) html = '<p class="vazio">Nenhum plano nessa combinação de filtros. Ajuste os filtros ou fale comigo pelo WhatsApp.</p>';
+        lista.forEach(function (p) {
+          var marcado = estado.comparar.indexOf(p.id) >= 0;
+          html += '<article class="plano">';
+          html += '<div class="topo-card"><span class="familia">' + FAMILIAS[p.categoria] + '</span>' + (p.selo ? '<span class="selo">' + esc(p.selo) + '</span>' : '') + '</div>';
+          if (p.categoria === "combo" || p.categoria === "solucao") {
+            html += '<div class="grande" style="font-size:24px;line-height:1.25">' + tituloGrande(p) + '</div>';
+          } else {
+            html += '<div class="grande">' + tituloGrande(p) + '</div>';
+          }
+          html += '<p class="detalhe-gb">' + detalheGB(p) + '</p>';
+          if (p.valorMensal != null) {
+            html += '<div class="preco">' + fmt(p.valorMensal) + '</div>';
+            html += '<div class="preco-sub">' + (p.categoria === "movel" ? "por mês, por linha" : "por mês") + '</div>';
+            if (p.promocao) html += '<p class="promo">Por ' + p.promocao.meses + ' meses. Depois, ' + fmt(p.promocao.valorDepois) + '/mês.</p>';
+            if (linhas > 1 && p.categoria === "movel") html += '<p class="total-linhas">Total para ' + linhas + ' linhas: ' + fmt(p.valorMensal * linhas) + '/mês</p>';
+            if (linhas > 1 && p.categoria === "combo") html += '<p class="total-linhas">Combo com 1 linha inclusa. Linhas adicionais: consulte pelo WhatsApp.</p>';
+          } else {
+            html += '<div class="preco" style="font-size:21px">Sob consulta</div><div class="preco-sub">valores confirmados no atendimento</div>';
+          }
+          html += '<a class="btn btn-verde" target="_blank" rel="noopener" href="' + waLink(msgPlano(p)) + '"><svg><use href="#i-whats"/></svg> Quero este plano</a>';
+          html += '<div class="rodape-card"><button class="link-detalhes" data-detalhes="' + p.id + '" aria-expanded="false">Ver detalhes</button>';
+          if (p.categoria !== "solucao") {
+            html += '<label class="chk-comparar"><input type="checkbox" data-comparar="' + p.id + '"' + (marcado ? " checked" : "") + ' /> Comparar</label>';
+          }
+          html += '</div>';
+          html += '<div class="mais" id="mais-' + p.id + '">';
+          html += '<p><b>Pagamento:</b> ' + esc(p.pagamento) + '<br /><b>Fidelidade:</b> ' + esc(p.fidelidade) + '</p>';
+          if (p.beneficios && p.beneficios.length) {
+            html += '<p style="margin-bottom:2px"><b>Benefícios e serviços:</b></p><ul>';
+            p.beneficios.forEach(function (b) { html += '<li>' + esc(BENEF_NOMES[b] || b) + '</li>'; });
+            html += '</ul>';
+          }
+          html += '<p>' + esc(p.restricoes) + '</p>';
+          html += '</div>';
+          html += '</article>';
+        });
+        $("#lista-planos").innerHTML = html;
+
+        $$("#lista-planos [data-detalhes]").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var alvo = document.getElementById("mais-" + btn.getAttribute("data-detalhes"));
+            var aberto = alvo.classList.toggle("aberto");
+            btn.setAttribute("aria-expanded", aberto ? "true" : "false");
+            btn.textContent = aberto ? "Ocultar detalhes" : "Ver detalhes";
+          });
+        });
+        $$("#lista-planos [data-comparar]").forEach(function (chk) {
+          chk.addEventListener("change", function () { alternarComparar(chk.getAttribute("data-comparar"), chk.checked, chk); });
+        });
+      }
+
+      $$(".servico").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          estado.servico = btn.getAttribute("data-servico");
+          $$(".servico").forEach(function (b) { b.setAttribute("aria-pressed", b === btn ? "true" : "false"); });
+          $("#bloco-operacao").classList.toggle("escondido", estado.servico !== "movel");
+          $("#bloco-filtros").classList.toggle("escondido", estado.servico === "solucao");
+          renderPlanos();
+        });
+      });
+      $$("[data-operacao]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          estado.operacao = btn.getAttribute("data-operacao");
+          $$("[data-operacao]").forEach(function (b) { b.setAttribute("aria-pressed", b === btn ? "true" : "false"); });
+          $("#op-desc").textContent = OP_DESCS[estado.operacao];
+          renderPlanos();
+        });
+      });
+      ["f-ordenar", "f-preco", "f-internet", "f-linhas"].forEach(function (id) {
+        $("#" + id).addEventListener("change", renderPlanos);
+        $("#" + id).addEventListener("input", renderPlanos);
+      });
+
+      /* ---------------- Comparar ---------------- */
+      function alternarComparar(id, incluir, chkEl) {
+        var p = porId[id];
+        if (incluir) {
+          if (estado.comparar.length && porId[estado.comparar[0]].categoria !== p.categoria) {
+            estado.comparar = [];
+          }
+          if (estado.comparar.indexOf(id) < 0) {
+            if (estado.comparar.length >= 3) {
+              if (chkEl) chkEl.checked = false;
+              document.getElementById("comparar").scrollIntoView({ behavior: "smooth" });
+              return;
+            }
+            estado.comparar.push(id);
+          }
+        } else {
+          estado.comparar = estado.comparar.filter(function (x) { return x !== id; });
+        }
+        renderPlanos();
+        renderComparacao();
+      }
+      function celulaGB(v) { return v ? v + "GB" : "—"; }
+      function renderComparacao() {
+        var area = $("#comparar-area");
+        var barra = $("#barra-comparar");
+        var sel = estado.comparar.map(function (id) { return porId[id]; }).filter(Boolean);
+        $("#barra-qtd").textContent = sel.length + (sel.length === 1 ? " plano selecionado" : " planos selecionados");
+        barra.classList.toggle("visivel", sel.length > 0);
+        if (sel.length < 2) {
+          area.innerHTML = '<div class="comparar-vazio">' + (sel.length === 1
+            ? "Você selecionou 1 plano. Marque mais um ou dois planos da mesma categoria para comparar."
+            : "Nenhum plano selecionado ainda. Marque “Comparar” em dois ou três planos da mesma categoria, na seção Contratar.") + '</div>';
+          return;
+        }
+        function linha(rotulo, valores, melhorIdx) {
+          var dif = valores.some(function (v) { return v !== valores[0]; });
+          var tds = valores.map(function (v, i) {
+            return '<td' + (melhorIdx === i ? ' class="melhor"' : '') + '>' + v + '</td>';
+          }).join("");
+          return '<tr' + (dif ? ' class="dif"' : '') + '><td class="rotulo">' + rotulo + '</td>' + tds + '</tr>';
+        }
+        var precos = sel.map(function (p) { return p.valorMensal; });
+        var menorPreco = precos.indexOf(Math.min.apply(null, precos));
+        var totais = sel.map(function (p) { return p.totalGB || 0; });
+        var maiorGB = totais.indexOf(Math.max.apply(null, totais));
+        var html = '<div class="tabela-wrap"><table class="comparacao"><thead><tr><th></th>' +
+          sel.map(function (p) { return '<th>' + esc(p.nome) + '</th>'; }).join("") + '</tr></thead><tbody>';
+        html += linha("Preço por mês", sel.map(function (p) { return fmt(p.valorMensal); }), menorPreco);
+        if (sel[0].categoria !== "fibra") {
+          html += linha("Internet total no celular", sel.map(function (p) { return celulaGB(p.totalGB); }), maiorGB);
+          html += linha("Franquia do plano", sel.map(function (p) { return celulaGB(p.franquiaGB); }), -1);
+          html += linha("Bônus", sel.map(function (p) { return celulaGB(p.bonusGB); }), -1);
+          html += linha("Mega Bônus (combo)", sel.map(function (p) { return celulaGB(p.megaBonusGB); }), -1);
+        }
+        if (sel[0].categoria !== "movel") {
+          html += linha("Velocidade da fibra", sel.map(function (p) { return p.velocidadeMega >= 1000 ? "1 Giga" : p.velocidadeMega + " Mega"; }), -1);
+          html += linha("Wi-Fi", sel.map(function (p) { return esc(p.subtitulo || "—"); }), -1);
+        }
+        html += linha("Promoção", sel.map(function (p) {
+          return p.promocao ? (fmt(p.valorMensal) + " por " + p.promocao.meses + " meses; depois " + fmt(p.promocao.valorDepois)) : "Sem desconto inicial";
+        }), -1);
+        html += linha("Pagamento", sel.map(function (p) { return esc(p.pagamento); }), -1);
+        html += linha("Fidelidade", sel.map(function (p) { return esc(p.fidelidade); }), -1);
+        html += linha("Benefícios", sel.map(function (p) { return p.beneficios.length + " itens"; }), -1);
+        html += '</tbody></table></div>';
+        html += '<div class="acoes">' + sel.map(function (p) {
+          return '<a class="btn btn-verde" target="_blank" rel="noopener" href="' + waLink(msgPlano(p)) + '"><svg><use href="#i-whats"/></svg> Quero o ' + esc(p.nome) + '</a>';
+        }).join("") + '</div>';
+        area.innerHTML = html;
+      }
+      $("#barra-limpar").addEventListener("click", function () {
+        estado.comparar = [];
+        renderPlanos();
+        renderComparacao();
+      });
+
+      /* ---------------- Economizar (simulador) ---------------- */
+      var selMovel = $("#s-movel"), selFibra = $("#s-fibra");
+      PLANOS.filter(function (p) { return p.categoria === "movel"; }).forEach(function (p) {
+        var o = document.createElement("option");
+        o.value = p.id; o.textContent = p.nome + " – " + fmt(p.valorMensal) + "/mês por linha";
+        if (p.id === "pos-80") o.selected = true;
+        selMovel.appendChild(o);
+      });
+      var oNenhuma = document.createElement("option");
+      oNenhuma.value = ""; oNenhuma.textContent = "Não tenho interesse";
+      selFibra.appendChild(oNenhuma);
+      PLANOS.filter(function (p) { return p.categoria === "fibra"; }).forEach(function (p) {
+        var o = document.createElement("option");
+        o.value = p.id;
+        o.textContent = p.nome + " – " + fmt(p.valorMensal) + "/mês" + (p.promocao ? " (por " + p.promocao.meses + " meses; depois " + fmt(p.promocao.valorDepois) + ")" : "");
+        selFibra.appendChild(o);
+      });
+
+      function custoPeriodo(plano, meses, multiplicador) {
+        var total = 0;
+        for (var m = 1; m <= meses; m++) {
+          var v = plano.valorMensal;
+          if (plano.promocao && m > plano.promocao.meses) v = plano.promocao.valorDepois;
+          total += v * (multiplicador || 1);
+        }
+        return total;
+      }
+      function parseValorBR(txt) {
+        if (!txt) return NaN;
+        var limpo = String(txt).replace(/[^\d.,]/g, "");
+        if (limpo.indexOf(",") >= 0) limpo = limpo.replace(/\./g, "").replace(",", ".");
+        return parseFloat(limpo);
+      }
+
+      $("#sim-form").addEventListener("submit", function (ev) {
+        ev.preventDefault();
+        var erro = $("#sim-erro");
+        var linhas = Math.max(1, parseInt($("#s-linhas").value, 10) || 1);
+        var valorHoje = parseValorBR($("#s-valor").value);
+        var periodo = parseInt($('input[name="s-periodo"]:checked').value, 10);
+        var movel = porId[selMovel.value];
+        var fibra = selFibra.value ? porId[selFibra.value] : null;
+        if (isNaN(valorHoje) || valorHoje <= 0) {
+          erro.textContent = "Informe quanto você paga por mês hoje para calcular a economia.";
+          erro.classList.remove("escondido");
+          $("#s-valor").focus();
+          return;
+        }
+        erro.classList.add("escondido");
+        var custoHoje = valorHoje * periodo;
+        var custoClaro = custoPeriodo(movel, periodo, linhas) + (fibra ? custoPeriodo(fibra, periodo, 1) : 0);
+        var economia = custoHoje - custoClaro;
+        var mensalClaro = custoClaro / periodo;
+        var res = $("#sim-resultado");
+        var titulo = economia > 0 ? "Você economiza" : (economia < 0 ? "Com esses planos, ficaria" : "O valor fica igual");
+        var valorGrande = economia > 0 ? fmt(economia) + " em " + periodo + " meses"
+          : (economia < 0 ? fmt(-economia) + " a mais em " + periodo + " meses" : fmt(0) + " de diferença");
+        var interesses = [];
+        if ($("#s-int-port").checked) interesses.push("manter meus números");
+        if ($("#s-int-migrar").checked) interesses.push("migrar a titularidade de CPF para CNPJ");
+        var msg = "Olá, " + CONSULTOR.nome + "! Fiz a simulação no site: tenho " + linhas + (linhas === 1 ? " linha" : " linhas") +
+          " e pago " + fmt(valorHoje) + "/mês hoje" + ($("#s-operadora").value ? " (" + $("#s-operadora").value + ")" : "") +
+          ". Com o " + movel.nome + (fibra ? " + " + fibra.nome : "") + ", pagaria " + fmt(mensalClaro) + "/mês em média (" +
+          fmt(custoClaro) + " em " + periodo + " meses). " + (economia > 0 ? "Economia de " + fmt(economia) + " no período." : "") +
+          (interesses.length ? " Tenho interesse em " + interesses.join(" e ") + "." : "") + " Pode me passar uma proposta?";
+        res.innerHTML =
+          '<h3>Resultado da simulação</h3>' +
+          '<p style="margin:0;color:#3c4043">' + titulo + '</p>' +
+          '<p class="economia' + (economia < 0 ? " negativa" : "") + '">' + valorGrande + '</p>' +
+          '<dl>' +
+          '<div><dt>Você paga hoje (' + periodo + ' meses)</dt><dd>' + fmt(custoHoje) + '</dd></div>' +
+          '<div><dt>Com a Claro (' + periodo + ' meses)</dt><dd>' + fmt(custoClaro) + '</dd></div>' +
+          '<div><dt>Média mensal com a Claro</dt><dd>' + fmt(mensalClaro) + '</dd></div>' +
+          '<div><dt>Plano de celular</dt><dd>' + esc(movel.nome) + ' × ' + linhas + '</dd></div>' +
+          (fibra ? '<div><dt>Internet fibra</dt><dd>' + esc(fibra.nome) + '</dd></div>' : '') +
+          '</dl>' +
+          '<p style="font-size:14px;color:#5f6368;margin:0 0 16px">A conta soma o valor de cada mês, inclusive os meses de promoção. Valores sujeitos à análise de elegibilidade e de crédito.</p>' +
+          '<a class="btn btn-verde" target="_blank" rel="noopener" href="' + waLink(msg) + '"><svg><use href="#i-whats"/></svg> Enviar simulação para o ' + CONSULTOR.nome + '</a>';
+        res.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      });
+
+      /* ---------------- Benefícios ---------------- */
+      function tipoTag(tipo) {
+        if (tipo === "incluso") return '<span class="tag tag-incluso">Incluso no plano</span>';
+        if (tipo === "desconto") return '<span class="tag tag-desconto">Desconto de parceiro</span>';
+        return '<span class="tag tag-contratacao">Contratação adicional</span>';
+      }
+      function renderBeneficios(filtro) {
+        var lista = BENEFICIOS.filter(function (b) { return filtro === "todos" || b.categoria === filtro; });
+        $("#lista-beneficios").innerHTML = lista.map(function (b) {
+          return '<article class="benef"><span class="tile"><svg><use href="#' + b.icone + '"/></svg></span>' +
+            '<div><h3>' + esc(b.nome) + '</h3>' + tipoTag(b.tipo) +
+            '<p>' + esc(b.explicacao) + '</p>' +
+            '<details><summary>Para quem e condições</summary>' +
+            '<p><b>Para quem:</b> ' + esc(b.aplicabilidade) + '</p><p><b>Condições:</b> ' + esc(b.condicoes) + '</p></details>' +
+            '</div></article>';
+        }).join("");
+      }
+      $$("#benef-filtros [data-bfiltro]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          $$("#benef-filtros [data-bfiltro]").forEach(function (b) { b.setAttribute("aria-pressed", b === btn ? "true" : "false"); });
+          renderBeneficios(btn.getAttribute("data-bfiltro"));
+        });
+      });
+
+      /* ---------------- Cobertura ---------------- */
+      $("#cob-form").addEventListener("submit", function (ev) {
+        ev.preventDefault();
+        var cep = $("#c-cep").value.trim(), num = $("#c-numero").value.trim(), comp = $("#c-comp").value.trim();
+        var erro = $("#cob-erro");
+        if (!cep || !num) {
+          erro.textContent = "Informe o CEP e o número do endereço para eu consultar a cobertura.";
+          erro.classList.remove("escondido");
+          return;
+        }
+        erro.classList.add("escondido");
+        var msg = "Olá, " + CONSULTOR.nome + "! Pode consultar a disponibilidade da Claro fibra no endereço da minha empresa? CEP: " + cep + ", número: " + num + (comp ? ", complemento: " + comp : "") + ".";
+        window.open(waLink(msg), "_blank", "noopener");
+      });
+
+      /* ---------------- FAQ ---------------- */
+      $("#faq").innerHTML = FAQ.map(function (item) {
+        return '<details><summary>' + esc(item[0]) + '</summary><p>' + esc(item[1]) + '</p></details>';
+      }).join("");
+
+      /* ---------------- Início ---------------- */
+      renderPlanos();
+      renderComparacao();
+      renderBeneficios("todos");
+    })();
+    </script>
+  </body>
+</html>
